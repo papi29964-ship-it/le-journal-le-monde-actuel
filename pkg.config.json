@@ -1,0 +1,9 @@
+{
+    "pkg": {
+        "scripts": "dist/demo.js",
+        "assets": [
+            "dist/public/**/*"
+        ],
+        "outputPath": "dist"
+    }
+}

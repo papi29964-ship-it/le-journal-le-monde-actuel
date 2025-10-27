@@ -1,0 +1,16 @@
+git remote add origin <REPO_URL>
+git push -u origin release/ready-for-owner{
+    "version": 2,
+    "builds": [
+        {
+            "src": "dist/public/**",
+            "use": "@vercel/static"
+        }
+    ],
+    "routes": [
+        {
+            "src": "/(.*)",
+            "dest": "/index.html"
+        }
+    ]
+}
